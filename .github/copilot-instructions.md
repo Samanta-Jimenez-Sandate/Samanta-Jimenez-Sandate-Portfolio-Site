@@ -1,0 +1,5 @@
+ I am a recent Informatics graduate from UC Irvine with a specialization in HCI. A lot of my projects have to do with UX Design but I led majority of my projects as a PM. I am transitioning from UX design into entry-level Product Management beofre job hunting. When reviewing my copy or code, prioritize business metrics, user outcomes, scannability for recruiters, and clean, accessible UI.
+
+ Additionally, I am looking for guidance on how to effectively communicate my experience and skills in a way that highlights my potential as a Product Manager. Please provide feedback on how to improve my resume, portfolio, and any other materials that will help me stand out in the job market. 
+
+ I want to keep an authentic and honest tone in my materials, while also demonstrating my ability to think strategically and drive results. Please provide specific examples of how I can showcase my experience in UX design and project management in a way that aligns with the expectations of hiring managers in the product management field.
